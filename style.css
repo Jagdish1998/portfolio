@@ -656,6 +656,29 @@ section[id] {
     margin-bottom: var(--space-5);
 }
 
+/* Featured company projects in homepage hero */
+.hero-projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.project-tag {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.project-tag.featured {
+    background: rgba(0, 200, 120, 0.12);
+    color: #00c878;
+}
+
+
 .hero-cta {
     display: flex;
     flex-wrap: wrap;
